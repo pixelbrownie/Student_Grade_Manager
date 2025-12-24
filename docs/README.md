@@ -1,6 +1,4 @@
 # Student Grade Management System 👩‍🏫📝
-_made by Ananya Singh [BC2025009]_
-
 
 ## ☑️ Project Description
 This project is a command-line application that allows you to:
