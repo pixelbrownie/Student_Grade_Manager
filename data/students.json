@@ -1,0 +1,101 @@
+[
+  {
+    "name": "Samridhhi Sharma",
+    "roll_no": "100",
+    "grades": [
+      [
+        "Mathematics",
+        92.5
+      ],
+      [
+        "Physics",
+        88.0
+      ],
+      [
+        "Chemistry",
+        85.0
+      ]
+    ]
+  },
+  {
+    "name": "Gaurav Patel",
+    "roll_no": "102",
+    "grades": [
+      [
+        "Mathematics",
+        78.5
+      ],
+      [
+        "Physics",
+        82.0
+      ],
+      [
+        "Chemistry",
+        75.5
+      ],
+      [
+        "Probability",
+        75.0
+      ]
+    ]
+  },
+  {
+    "name": "Ananya",
+    "roll_no": "105",
+    "grades": [
+      [
+        "Mathematics",
+        72.7
+      ],
+      [
+        "Physics",
+        86.0
+      ],
+      [
+        "Chemistry",
+        65.9
+      ],
+      [
+        "Probability",
+        56.4
+      ]
+    ]
+  },
+  {
+    "name": "Mukesh ambani",
+    "roll_no": "201",
+    "grades": [
+      [
+        "Mathematics",
+        99.5
+      ],
+      [
+        "Physics",
+        85.4
+      ],
+      [
+        "Chemistry",
+        69.5
+      ],
+      [
+        "Probability",
+        67.7
+      ]
+    ]
+  },
+  {
+    "name": "PK",
+    "roll_no": "168",
+    "grades": [
+      [
+        "Chemistry",
+        89.8
+      ]
+    ]
+  },
+  {
+    "name": "Madhur Popli",
+    "roll_no": "123",
+    "grades": []
+  }
+]
